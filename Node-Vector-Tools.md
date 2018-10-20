@@ -60,9 +60,9 @@ cd tl
 npm install
 ```
 
-Install mapbox studio classic and authorise the install(requires a mapbox user account)
+Install mapbox studio classic 3.8 and authorise the install(requires a mapbox user account)
 
-
+https://github.com/mapbox/mapbox-studio-classic/releases
 https://www.mapbox.com/mapbox-studio-classic/#linux
 
 Download and extract do an npm start
