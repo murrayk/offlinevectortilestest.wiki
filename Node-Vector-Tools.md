@@ -59,7 +59,16 @@ nvm use 0.10.33
 cd tl
 npm install
 ```
-
+or if the above doesn't work anymore
+```
+nvm use 8.10.0
+mkdir tl
+cd tl
+ npm install tl
+npm install mbtiles tilelive-file
+npm install tilelive-tmsource
+cd tl/node_modules/tl/bin
+```
 Install mapbox studio classic 3.8 and authorise the install(requires a mapbox user account)
 
 https://github.com/mapbox/mapbox-studio-classic/releases
