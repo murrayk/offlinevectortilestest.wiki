@@ -19,6 +19,8 @@ Copy your vector mbtiles to the server and start the server as follows
 murray@murray-VirtualBox:~/tl$ cd ~
 murray@murray-VirtualBox:~$ mkdir mbtiles
 murray@murray-VirtualBox:~$ cp ~/tl/bin/out.mbtiles ~/mbtiles/
+or
+cp ~/git-repo/tl/node_modules/tl/bin/out.mbtiles ~/mbtiles/
 murray@murray-VirtualBox:~$ cd mbtiles/
 murray@murray-VirtualBox:~/mbtiles$ ls
 out.mbtiles
