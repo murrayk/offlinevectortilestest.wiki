@@ -15,7 +15,16 @@ Install the postgis extensions
 ```shell
 sudo apt-get install -y postgis postgresql-9.3-postgis-2.1
 ```
-
+for 18.04
+```
+sudo apt-get update
+sudo apt-get install -y postgresql postgresql-contrib
+sudo apt-get install postgis
+sudo su postgres
+psql
+select version();
+10.5 ....
+```
 Security 
 Change to trust for local from peer authentication
 `sudo gedit /etc/postgresql/9.3/main/pg_hba.conf`
