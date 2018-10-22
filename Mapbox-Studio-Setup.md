@@ -1,3 +1,14 @@
+To install  on 18.04
+```
+curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | bash
+npm install v0.10.33
+apt-get install python
+git clone https://github.com/mapbox/mapbox-studio-classic.git
+cd mapbox-studio-classic
+npm install
+npm start
+```
+
 Start mapbox studio
 
 ```
