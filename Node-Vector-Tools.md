@@ -8,10 +8,13 @@ Use node version manager to install node
 
 Install nvm
 ```
-curl https://raw.githubusercontent.com/creationix/nvm/v0.11.1/install.sh | bash
+//curl https://raw.githubusercontent.com/creationix/nvm/v0.11.1/install.sh | bash
+
+curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | bash
 source ~/.profile
 nvm install 0.10.33
 ```
+
 
 Use this repo from kartotherian to make the database compatible with Mapbox studio as a source for osm2pgsql imported database
 
